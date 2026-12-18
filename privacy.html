@@ -1,0 +1,64 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy · Untossed</title><link rel="icon" href="favicon.png"><style>:root{--bg:#f8f1e6;--ink:#1c2a20;--green:#0b3d1f;--red:#c8402a;--mute:#5b6656;--line:#e6dccb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Inter,sans-serif}
+main{max-width:760px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:18px}header img{height:56px}
+h1{font-family:Georgia,"Fraunces",serif;color:var(--green);font-size:32px;margin:6px 0 4px}h2{font-family:Georgia,serif;color:var(--green);font-size:21px;margin:28px 0 6px}
+p,li{color:var(--ink)}.mute{color:var(--mute);font-size:14px}a{color:var(--red)}
+table{width:100%;border-collapse:collapse;font-size:14.5px;margin:8px 0}td,th{border-top:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}th{color:var(--mute);font-weight:600}
+.box{background:#fffaf2;border:1px solid var(--line);border-radius:14px;padding:14px 16px}</style></head><body><main>
+<header><a href="./"><img src="logo-full.png" alt="Untossed"></a></header>
+<h1>Privacy Policy</h1>
+<p class="mute">Last updated: December 15, 2026</p>
+<div class="box"><b>The short version:</b> Untossed has no ads and no tracking. Accounts are optional: without one, your kitchen, plans and history stay on your device. If you sign in, we store them in your account so they sync across devices and with your household. When you use an AI feature, the food names or photo you send are processed by Anthropic's Claude to give you an answer. We never sell your data.</div>
+
+<h2>Who we are</h2>
+<p>Untossed is an app that helps households waste less food. It is made by the Untossed team (Peyton Sardinha, Elsie Rogue, Josue Alvarado Rosales and Alyssa Sawyer). In this policy, "we" means the Untossed team.</p>
+
+<h2>Data stored on your device</h2>
+<p>Everything you enter (your name or nickname, the food in your kitchen, expiry dates, meal plans, shopping list, saved recipes, activity history and settings) is saved in your browser's or app's local storage on your device. It is not sent to us. Deleting the app, clearing your browser data, or using <b>Settings → Start over as a new user</b> erases it.</p>
+
+<h2>Accounts and households (optional)</h2>
+<p>If you sign in, we keep your email address, your first name, and your kitchen data (food, expiry dates and prices, shopping list, meal plans, saved recipes, activity history and settings) in our database, hosted by Supabase, so you can use the app on several devices. We send a sign-in code to your email. If you join a household, its members see the shared kitchen and each other's first names, never email addresses. Your daily usage counters are never uploaded.</p>
+
+<h2>Data that leaves your device</h2>
+<table>
+<tr><th>Feature</th><th>What is sent</th><th>Sent to</th></tr>
+<tr><td>AI chef, AI storage tips</td><td>Names and dates of the food in your kitchen and your recipe choices (diet, servings, time)</td><td>Anthropic Claude, through our AI server (a Cloudflare Worker)</td></tr>
+<tr><td>AI photo scan, receipt scan, reading a date on a package</td><td>The photo you choose (groceries, a receipt or a package label)</td><td>Anthropic Claude, through our AI server</td></tr>
+<tr><td>Fridge check-in photo</td><td>The fridge photo you take and the names of the food the app lists in your fridge</td><td>Anthropic Claude, through our AI server</td></tr>
+<tr><td>Order emails (pasted)</td><td>The order email text you paste</td><td>Anthropic Claude, through our AI server (or read only on your phone if AI is off)</td></tr>
+<tr><td>Order emails (forwarded)</td><td>Only the emails you forward to your private orders+…@secondserving.app address. We read them to find the food, send the text to Anthropic Claude for that, and keep the result in your account until you add or dismiss it (then it is deleted). Get a new address anytime to stop it.</td><td>Cloudflare (email), Anthropic Claude, Supabase</td></tr>
+<tr><td>Savings guarantee claim</td><td>The month, what you saved, what the plan cost and how many days you logged</td><td>Supabase (our database), so we can refund you</td></tr>
+<tr><td>Account and household sync</td><td>Your email, first name and kitchen data, as described above</td><td>Supabase (our database)</td></tr>
+<tr><td>Hands-free cooking</td><td>Your voice while hands-free is on, to understand "next", "back" and "repeat"</td><td>Your phone's own speech service (Google on Android, Apple on iPhone). We never receive or keep recordings.</td></tr>
+<tr><td>Barcode lookup</td><td>The barcode number</td><td>Open Food Facts</td></tr>
+<tr><td>Recipes and food photos</td><td>Search words such as a dish or ingredient name</td><td>TheMealDB and Wikimedia Commons</td></tr>
+<tr><td>Subscriptions (phone apps)</td><td>Purchase and subscription status with an anonymous ID</td><td>Apple App Store or Google Play, and RevenueCat</td></tr>
+<tr><td>Feedback</td><td>Only what you choose to write</td><td>GitHub, if you use the Feedback button</td></tr>
+</table>
+<p>Our AI server only passes requests on to Anthropic and does not store them. Like any web server, Cloudflare briefly processes your IP address to deliver the request and to limit abuse. Anthropic processes AI requests under its <a href="https://www.anthropic.com/legal/commercial-terms">Commercial Terms</a> and does not use them to train its models; still, please don't put personal information in AI requests. Each of the services above has its own privacy policy.</p>
+
+<h2>Camera and photos</h2>
+<p>The camera is used only while the barcode scanner is open, to read barcodes on your device. Video is never recorded or uploaded. A photo is sent only when you choose an AI photo scan or the fridge check-in, and only to Anthropic Claude as described above.</p>
+
+<h2>Notifications</h2>
+<p>If you turn on notifications, the app shows reminders about food that is about to spoil and, with Premium, a dinner idea at 5 PM. They are scheduled on your device.</p>
+
+<h2>What we don't do</h2>
+<ul><li>No account is required to use the app.</li><li>No advertising and no ad tracking.</li><li>No analytics or tracking cookies.</li><li>We never sell or share your personal information.</li></ul>
+
+<h2>Children</h2>
+<p>Untossed is meant for people aged 13 and older and is not directed to children under 13. We do not knowingly collect personal information from children.</p>
+
+<h2 id="delete-data">Your choices and deleting your data</h2>
+<p>You can use the app without any AI feature, deny camera access and type items instead, and erase all data at any time in Settings. If you never signed in, we keep nothing about you on our servers.</p>
+<p><b>To delete your account:</b> open the app, go to <b>Account</b>, tap <b>Delete account</b> and tap again to confirm. Your account, email, name and personal data are deleted from our servers right away. A shared household kitchen stays with its other members; if you were the only member, it is deleted too. You can also email <a href="mailto:support@untossed.app">support@untossed.app</a> to ask us to delete your account.</p>
+<p><b>To delete all your data:</b> open the app, go to <b>Settings</b>, tap <b>Start over as a new user</b> and tap again to confirm. This erases your kitchen, plans, history, settings and access code from the device. Uninstalling the app or clearing your browser data does the same. An active subscription is not canceled by this: cancel it in Google Play or the App Store under Subscriptions. To ask us anything about your data, use the Feedback button in the app or open an issue at <a href="https://github.com/jussidk/second-serving/issues">github.com/jussidk/second-serving/issues</a>.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, we will update the date at the top and, for important changes, tell you in the app.</p>
+
+<h2>Contact</h2>
+<p>Questions or requests: email <a href="mailto:support@untossed.app">support@untossed.app</a>, use the Feedback button in the app or open an issue at <a href="https://github.com/jussidk/second-serving/issues">github.com/jussidk/second-serving/issues</a>.</p>
+</main></body></html>
